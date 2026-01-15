@@ -1,0 +1,23 @@
+.btn-soft-info {
+    color: #0dcaf0;
+    background-color: rgba(13, 202, 240, 0.1);
+    border-color: transparent;
+}
+
+.btn-soft-info:hover {
+    color: #fff;
+    background-color: #0dcaf0;
+    border-color: #0dcaf0;
+}
+
+.btn-soft-warning {
+    color: #ffc107;
+    background-color: rgba(255, 193, 7, 0.1);
+    border-color: transparent;
+}
+
+.btn-soft-warning:hover {
+    color: #000;
+    background-color: #ffc107;
+    border-color: #ffc107;
+}
